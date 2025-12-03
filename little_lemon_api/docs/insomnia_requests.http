@@ -1,0 +1,15 @@
+### GET MENU
+GET http://127.0.0.1:8000/api/menu/
+
+### POST MENU
+POST http://127.0.0.1:8000/api/menu/
+Content-Type: application/json
+
+{
+  "title": "Pasta",
+  "price": 10.50,
+  "inventory": 5
+}
+
+### GET BOOKINGS
+GET http://127.0.0.1:8000/api/booking/
